@@ -1,0 +1,12 @@
+parametro,valor,unidad,origen
+servidores,100,unidades,Supuesto didáctico
+potencia_por_servidor,500,W,Supuesto didáctico
+PUE,1.3,adimensional,Supuesto didáctico
+horas_diarias,24,h,Supuesto didáctico
+dias_mes,30,días,Supuesto didáctico
+incremento_lineal,10,servidores/mes,Supuesto didáctico
+razon_geometrica,1.1,adimensional,Supuesto didáctico
+T_inicial,32,°C,Supuesto didáctico
+T_ambiente,22,°C,Supuesto didáctico
+k,0.2,min^-1,Supuesto didáctico
+T_objetivo,24,°C,Supuesto didáctico

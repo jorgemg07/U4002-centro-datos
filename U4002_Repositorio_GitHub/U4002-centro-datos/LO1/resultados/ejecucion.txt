@@ -1,0 +1,28 @@
+Potencia IT: 50 kW | Total: 65 kW | Auxiliar: 15 kW
+Energía diaria: 1560 kWh | Mensual: 46800 kWh | SI: 5.616e+09 J
+Potencia auxiliar: 23.08 % de la potencia total
+Mes | Lineal | Geométrico (teórico) | Energía lineal (kWh/día) | Energía geométrica
+  1 |    100 |              100.000 |                   1560.00 |            1560.00
+  2 |    110 |              110.000 |                   1716.00 |            1716.00
+  3 |    120 |              121.000 |                   1872.00 |            1887.60
+  4 |    130 |              133.100 |                   2028.00 |            2076.36
+  5 |    140 |              146.410 |                   2184.00 |            2284.00
+  6 |    150 |              161.051 |                   2340.00 |            2512.40
+Mes 6: con 161 servidores enteros, 2511.60 kWh/día
+T(5)=25.6788 °C, T(10)=23.3534 °C
+Tiempo analítico: 8.047190 min; cruce numérico: 8.047190 min
+P1 | Potencia IT: 50 vs 50 kW | error 0 | OK
+P1 | Potencia total: 65 vs 65 kW | error 0 | OK
+P1 | Potencia auxiliar: 15 vs 15 kW | error 0 | OK
+P1 | Energía diaria: 1560 vs 1560 kWh | error 0 | OK
+P1 | Energía mensual: 46800 vs 46800 kWh | error 0 | OK
+P1 | Energía diaria en SI: 5.616e+09 vs 5.616e+09 J | error 0 | OK
+P2 | Servidores lineal mes 6: 150 vs 150 servidores | error 0 | OK
+P2 | Servidores geométrico mes 6 (teórico): 161.051 vs 161.051 servidores | error 5.68e-14 | OK
+P2 | Energía lineal mes 6: 2340 vs 2340 kWh/día | error 0 | OK
+P2 | Energía geométrica mes 6 (teórica): 2512.3956 vs 2512.3956 kWh/día | error 9.09e-13 | OK
+P2 | Energía con 161 servidores enteros: 2511.6 vs 2511.6 kWh/día | error 4.55e-13 | OK
+P3 | Temperatura a 5 min: 25.678794 vs 25.678794 °C | error 1.44e-11 | OK
+P3 | Temperatura a 10 min: 23.353353 vs 23.353353 °C | error 3.39e-11 | OK
+P3 | Tiempo para 24 °C: 8.0471896 vs 8.0471896 min | error 1.54e-08 | OK
+Comprobaciones: 14 | OK: 14

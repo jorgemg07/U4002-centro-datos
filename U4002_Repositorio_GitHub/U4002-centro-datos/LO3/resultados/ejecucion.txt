@@ -1,0 +1,82 @@
+Amplitud FFT: analítico 8; numérico 8 kW; error 8.88e-16; tolerancia 1e-08; OK
+Frecuencia FFT: analítico 0.041666667; numérico 0.041666667 h^-1; error 0; tolerancia 1e-10; OK
+Potencia máxima: analítico 58; numérico 58 kW; error 0; tolerancia 1e-08; OK
+Potencia mínima: analítico 42; numérico 42 kW; error 0; tolerancia 1e-08; OK
+Hora del máximo: analítico 10; numérico 10 h; error 0; tolerancia 0.001; OK
+Duración P>56: analítico 5.5212829; numérico 5.5212829 h; error 6.83e-08; tolerancia 0.001; OK
+Energía total diaria: analítico 1560; numérico 1560 kWh; error 0; tolerancia 1e-07; OK
+Cruces del umbral (h): [ 7.23935856 12.76064144]
+Base     máximo a 10.000 h, duración/ciclo 5.521 h
+A=12     máximo a 10.000 h, duración/ciclo 7.999 h
+T=12     máximo a 5.000 h, duración/ciclo 2.760 h
+Fase=0   máximo a 6.000 h, duración/ciclo 5.521 h
+Paso 0.5 h: primer punto 7.5000 h, interpolación 7.248666 h
+Paso 0.1 h: primer punto 7.3000 h, interpolación 7.239714 h
+Paso 0.01 h: primer punto 7.2400 h, interpolación 7.239359 h
+Ventana 72 h: amplitud FFT = 8.000 kW
+Ventana 30 h: amplitud FFT = 6.523 kW
+Amplitud ajustada: analítico 10; numérico 10 mm/s; error 5.33e-15; tolerancia 1e-08; OK
+Fase ajustada: analítico -23.130102; numérico -23.130102 deg; error 4.4e-11; tolerancia 1e-08; OK
+Error máximo de onda: analítico 0; numérico 1.6431301e-14 mm/s; error 1.64e-14; tolerancia 1e-08; OK
+R con desfase 0°: analítico 14; numérico 14 mm/s; error 0; tolerancia 1e-05; OK
+R con desfase 60°: analítico 12.165525; numérico 12.165525 mm/s; error 2.24e-07; tolerancia 1e-05; OK
+R con desfase 90°: analítico 10; numérico 9.9999999 mm/s; error 5.3e-08; tolerancia 1e-05; OK
+R con desfase 120°: analítico 7.2111026; numérico 7.2111024 mm/s; error 1.12e-07; tolerancia 1e-05; OK
+R con desfase 180°: analítico 2; numérico 2 mm/s; error 0; tolerancia 1e-05; OK
+Desfase necesario para R=8 (analítico): 112.02431283704216
+arctan: -47.19212373402099 ; atan2: 132.80787626597902
+Componentes: [[ 4.53153894  2.11309131]
+ [-2.68115555  2.24975663]] ; resultante: [1.85038338 4.36284794]
+θ2=25°: |R|=8.5000 m/s
+θ2=90°: |R|=7.2140 m/s
+θ2=140°: |R|=4.7390 m/s
+θ2=205°: |R|=1.5000 m/s
+Módulo 2D por norma: analítico 4.7390253; numérico 4.7390253 m/s; error 1.55e-12; tolerancia 1e-08; OK
+Módulo 2D por ley de cosenos: analítico 4.7390253; numérico 4.7390253 m/s; error 1.55e-12; tolerancia 1e-08; OK
+Dirección 2D: analítico 67.017091; numérico 67.017091 deg; error 3.57e-11; tolerancia 1e-08; OK
+Distancia C-S1: analítico 6.2201286; numérico 6.2201286 m; error 3.36e-11; tolerancia 1e-08; OK
+Elevación S1: analítico 12.063691; numérico 12.063691 deg; error 1.5e-10; tolerancia 1e-08; OK
+Ángulo entre trayectorias: analítico 23.076113; numérico 23.076113 deg; error 1.25e-10; tolerancia 1e-08; OK
+Tiempo ideal a 2 m/s: analítico 3.1100643; numérico 3.1100643 s; error 1.68e-11; tolerancia 1e-08; OK
+d1: [ 6.  -1.   1.3] ; d2: [9.  2.  0.7] ; unitario: [ 0.96461028 -0.16076838  0.20899889] ; ángulos directores: [15.28851797 99.25149854 77.93630868]
+Velocidad ideal 3D: [ 1.92922056 -0.32153676  0.41799779] m/s
+z=1 m: elevación=4.699°
+z=1.8 m: elevación=12.064°
+z=2.6 m: elevación=19.047°
+Identidad cosh²-sinh²: analítico 1; numérico 1 -; error 1.11e-16; tolerancia 1e-12; OK
+Temperatura punta: analítico 61.308256; numérico 61.308256 °C; error 3.47e-11; tolerancia 1e-08; OK
+Calor por aleta: analítico 0.23581229; numérico 0.23581229 W; error 5.64e-14; tolerancia 1e-08; OK
+Error máximo perfil: analítico 0; numérico 5.6843419e-14 K; error 5.68e-14; tolerancia 1e-08; OK
+m= 22.360679774997898 ; q exacto= 0.23581228958705683
+Amplitud térmica de punta para ΔTb=2 K: 1.8154127896032617 K
+L=10 mm: q=0.12361 W
+L=20 mm: q=0.23581 W
+L=40 mm: q=0.40102 W
+L=80 mm: q=0.53144 W
+Comprobaciones: 26 | OK: 26 | Revisar: 0
+P1  Amplitud FFT: 8 vs 8 kW | error 8.9e-16 / tol 1e-08 | OK
+P1  Frecuencia FFT: 0.04166667 vs 0.04166667 h^-1 | error 0 / tol 1e-10 | OK
+P1  Potencia máxima: 58 vs 58 kW | error 0 / tol 1e-08 | OK
+P1  Potencia mínima: 42 vs 42 kW | error 0 / tol 1e-08 | OK
+P1  Hora del máximo: 10 vs 10 h | error 0 / tol 0.001 | OK
+P1  Duración P>56: 5.521283 vs 5.521283 h | error 6.8e-08 / tol 0.001 | OK
+P1  Energía total diaria: 1560 vs 1560 kWh | error 0 / tol 1e-07 | OK
+P2  Amplitud ajustada: 10 vs 10 mm/s | error 5.3e-15 / tol 1e-08 | OK
+P2  Fase ajustada: -23.1301 vs -23.1301 deg | error 4.4e-11 / tol 1e-08 | OK
+P2  Error máximo de onda: 0 vs 1.64313e-14 mm/s | error 1.6e-14 / tol 1e-08 | OK
+P2e R con desfase 0°: 14 vs 14 mm/s | error 0 / tol 1e-05 | OK
+P2e R con desfase 60°: 12.16553 vs 12.16552 mm/s | error 2.2e-07 / tol 1e-05 | OK
+P2e R con desfase 90°: 10 vs 10 mm/s | error 5.3e-08 / tol 1e-05 | OK
+P2e R con desfase 120°: 7.211103 vs 7.211102 mm/s | error 1.1e-07 / tol 1e-05 | OK
+P2e R con desfase 180°: 2 vs 2 mm/s | error 0 / tol 1e-05 | OK
+P3  Módulo 2D por norma: 4.739025 vs 4.739025 m/s | error 1.5e-12 / tol 1e-08 | OK
+P3  Módulo 2D por ley de cosenos: 4.739025 vs 4.739025 m/s | error 1.5e-12 / tol 1e-08 | OK
+P3  Dirección 2D: 67.01709 vs 67.01709 deg | error 3.6e-11 / tol 1e-08 | OK
+P3  Distancia C-S1: 6.220129 vs 6.220129 m | error 3.4e-11 / tol 1e-08 | OK
+P3  Elevación S1: 12.06369 vs 12.06369 deg | error 1.5e-10 / tol 1e-08 | OK
+P3  Ángulo entre trayectorias: 23.07611 vs 23.07611 deg | error 1.3e-10 / tol 1e-08 | OK
+P3  Tiempo ideal a 2 m/s: 3.110064 vs 3.110064 s | error 1.7e-11 / tol 1e-08 | OK
+P4  Identidad cosh²-sinh²: 1 vs 1 - | error 1.1e-16 / tol 1e-12 | OK
+P4  Temperatura punta: 61.30826 vs 61.30826 °C | error 3.5e-11 / tol 1e-08 | OK
+P4  Calor por aleta: 0.2358123 vs 0.2358123 W | error 5.6e-14 / tol 1e-08 | OK
+P4  Error máximo perfil: 0 vs 5.684342e-14 K | error 5.7e-14 / tol 1e-08 | OK

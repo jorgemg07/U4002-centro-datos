@@ -1,0 +1,16 @@
+parametro,valor,unidad,origen
+semilla,4002,adimensional,Supuesto didáctico
+ventanas,30,unidades,Supuesto didáctico
+media_CPU,60,%,Supuesto didáctico
+desv_CPU,12,puntos porcentuales,Supuesto didáctico
+intercepto_potencia,35,kW,Supuesto didáctico
+pendiente_potencia,0.25,kW/punto porcentual,Supuesto didáctico
+desv_ruido_potencia,1.3,kW,Supuesto didáctico
+intercepto_temp,22,°C,Supuesto didáctico
+pendiente_temp,0.06,°C/punto porcentual,Supuesto didáctico
+desv_ruido_temp,0.6,°C,Supuesto didáctico
+prob_incidencia,0.02,adimensional,Supuesto didáctico
+lambda_poisson,2,alarmas/día,Supuesto didáctico
+umbral_potencia,50,kW,Supuesto didáctico
+umbral_temp,27,°C,Supuesto didáctico
+alfa,0.05,adimensional,Supuesto didáctico

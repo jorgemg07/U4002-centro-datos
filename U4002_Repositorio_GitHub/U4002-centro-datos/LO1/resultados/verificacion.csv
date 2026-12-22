@@ -1,0 +1,15 @@
+﻿Problema,Magnitud,Analitico,Computacional,Unidad,Error_absoluto,Tolerancia,Resultado
+P1,Potencia IT,50.0,50.0,kW,0.0,1e-10,OK
+P1,Potencia total,65.0,65.0,kW,0.0,1e-10,OK
+P1,Potencia auxiliar,15.0,15.0,kW,0.0,1e-10,OK
+P1,Energía diaria,1560.0,1560.0,kWh,0.0,1e-08,OK
+P1,Energía mensual,46800.0,46800.0,kWh,0.0,1e-07,OK
+P1,Energía diaria en SI,5616000000.0,5616000000.0,J,0.0,0.0001,OK
+P2,Servidores lineal mes 6,150.0,150.0,servidores,0.0,1e-10,OK
+P2,Servidores geométrico mes 6 (teórico),161.051,161.05100000000004,servidores,5.684341886080802e-14,1e-08,OK
+P2,Energía lineal mes 6,2340.0,2340.0,kWh/día,0.0,1e-08,OK
+P2,Energía geométrica mes 6 (teórica),2512.3956,2512.3956000000007,kWh/día,9.094947017729282e-13,1e-07,OK
+P2,Energía con 161 servidores enteros,2511.6,2511.6000000000004,kWh/día,4.547473508864641e-13,1e-08,OK
+P3,Temperatura a 5 min,25.6787944117,25.678794411714424,°C,1.4424017535930034e-11,1e-08,OK
+P3,Temperatura a 10 min,23.3533528324,23.353352832366127,°C,3.3871572213683976e-11,1e-08,OK
+P3,Tiempo para 24 °C,8.047189562170502,8.047189577533656,min,1.5363154304282034e-08,0.001,OK

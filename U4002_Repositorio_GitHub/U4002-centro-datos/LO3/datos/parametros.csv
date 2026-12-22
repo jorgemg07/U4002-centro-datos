@@ -1,0 +1,30 @@
+parametro,valor,unidad,origen
+potencia_media,50,kW,Supuesto didáctico
+amplitud_potencia,8,kW,Supuesto didáctico
+periodo,24,h,Supuesto didáctico
+fase_potencia,-60,grados,Supuesto didáctico
+umbral_potencia,56,kW,Supuesto didáctico
+amplitud_ventilador_1,6,mm/s,Supuesto didáctico
+amplitud_ventilador_2,8,mm/s,Supuesto didáctico
+fase_ventilador_1,30,grados,Supuesto didáctico
+fase_ventilador_2,-60,grados,Supuesto didáctico
+frecuencia,50,Hz,Supuesto didáctico
+velocidad_1,5,m/s,Supuesto didáctico
+velocidad_2,3.5,m/s,Supuesto didáctico
+angulo_1,25,grados,Supuesto didáctico
+angulo_2,140,grados,Supuesto didáctico
+C_x,0,m,Supuesto didáctico
+C_y,4,m,Supuesto didáctico
+C_z,0.5,m,Supuesto didáctico
+S1_x,6,m,Supuesto didáctico
+S1_y,3,m,Supuesto didáctico
+S1_z,1.8,m,Supuesto didáctico
+S2_x,9,m,Supuesto didáctico
+S2_y,6,m,Supuesto didáctico
+S2_z,1.2,m,Supuesto didáctico
+diametro_aleta,0.002,m,Supuesto didáctico
+longitud_aleta,0.02,m,Supuesto didáctico
+conductividad,200,W/(m K),Supuesto didáctico
+conveccion,50,W/(m² K),Supuesto didáctico
+temperatura_base,65,°C,Supuesto didáctico
+temperatura_aire,25,°C,Supuesto didáctico

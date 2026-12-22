@@ -1,0 +1,38 @@
+Filas: 30 columnas: 4
+Valores ausentes: 0 IDs duplicados: 0
+Primeras cinco filas:
+[[ 1.   49.   50.03 25.4 ]
+ [ 2.   63.   51.32 26.3 ]
+ [ 3.   46.   46.64 25.3 ]
+ [ 4.   31.   40.8  24.4 ]
+ [ 5.   68.   52.93 25.8 ]]
+CPU : {'sum': 1781.0, 'sum2': 111637.0, 'mean': 59.36667, 'median': 62.5, 'modes': '[np.float64(65.0), np.float64(71.0)]', 'freq': '3', 'sd': 14.26953, 'variance': 203.61954, 'min': 24.0, 'max': 86.0, 'q1': 52.25, 'q3': 68.75}
+Potencia IT : {'sum': 1494.65, 'sum2': 74976.0309, 'mean': 49.82167, 'median': 51.02, 'modes': '[]', 'freq': '1', 'sd': 4.19391, 'variance': 17.58886, 'min': 39.2, 'max': 56.52, 'q1': 48.1325, 'q3': 52.39}
+Temperatura : {'sum': 769.3, 'sum2': 19755.79, 'mean': 25.64333, 'median': 25.75, 'modes': '[np.float64(26.1)]', 'freq': '4', 'sd': 0.98914, 'variance': 0.9784, 'min': 23.1, 'max': 27.4, 'q1': 25.3, 'q3': 26.3}
+Potencia total media estimada con PUE fijo: 64.76816666666669 kW
+Sxx=5904.966667; Syy=510.076817; Sxy=1671.121667; cov=57.624885
+r=0.962901; recta: P=33.020738+0.283003 CPU; R²=0.927178
+Predicción en 70% CPU: 52.8309 kW (solo dentro de la simulación)
+Binomial P(0,1,2): [0.13261956 0.27065215 0.27341391]
+Poisson P(0,1,2,3): [0.13533528 0.27067057 0.27067057 0.18044704]
+P(X>=3)=0.323314; P(Y>=4)=0.142877; P(T>27)=0.085100
+Frecuencia empírica T>27: 1 / 30
+Shapiro-Wilk T (diagnóstico, no prueba de normalidad): ShapiroResult(statistic=np.float64(0.9474294933275883), pvalue=np.float64(0.14422118566181047))
+k=20, n=30, proporción=0.666667, p=0.04936857
+IC unilateral 95% de p: [0.500561, 1.000000]
+Decisión: rechazar H0
+Conclusión limitada a la simulación; resultado muy cercano a 0,05.
+Comprobaciones analíticas vs computacionales: 13
+CPU media: 59.366667 vs 59.366667; error=0; OK
+CPU desviación: 14.269532 vs 14.269532; error=8.88e-15; OK
+Potencia IT media: 49.821667 vs 49.821667; error=0; OK
+Potencia IT desviación: 4.193907 vs 4.193907; error=1.76e-13; OK
+Temperatura media: 25.643333 vs 25.643333; error=0; OK
+Temperatura desviación: 0.9891422 vs 0.9891422; error=6.84e-14; OK
+Pearson: 0.96290081 vs 0.96290081; error=1.11e-16; OK
+Pendiente: 0.28300273 vs 0.28300273; error=0; OK
+Intercepto: 33.020738 vs 33.020738; error=0; OK
+Binomial >= 3: 0.32331438 vs 0.32331438; error=1.05e-15; OK
+Poisson >= 4: 0.14287654 vs 0.14287654; error=1.11e-16; OK
+Normal T>27: 0.085100418 vs 0.085100418; error=1.39e-17; OK
+Contraste binomial p-valor: 0.049368573 vs 0.049368573; error=1.39e-17; OK
